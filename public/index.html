@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mood Journal</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="wrap">
+
+    <header class="hero">
+      <p class="today" id="todayLabel"></p>
+      <h1>How are you feeling today?</h1>
+      <p class="sub">Pick the face that fits right now — a few words are optional.</p>
+    </header>
+
+    <!-- Log form -->
+    <section class="card">
+      <form id="moodForm" novalidate>
+        <div class="mood-grid" id="moodPicker" role="radiogroup" aria-label="Choose your mood">
+          <button type="button" class="mood" data-mood="1" aria-label="Rough">
+            <span class="emoji">😞</span><span class="name">Rough</span>
+          </button>
+          <button type="button" class="mood" data-mood="2" aria-label="Meh">
+            <span class="emoji">😕</span><span class="name">Meh</span>
+          </button>
+          <button type="button" class="mood" data-mood="3" aria-label="Okay">
+            <span class="emoji">😐</span><span class="name">Okay</span>
+          </button>
+          <button type="button" class="mood" data-mood="4" aria-label="Good">
+            <span class="emoji">🙂</span><span class="name">Good</span>
+          </button>
+          <button type="button" class="mood" data-mood="5" aria-label="Great">
+            <span class="emoji">😄</span><span class="name">Great</span>
+          </button>
+        </div>
+
+        <label class="field-label" for="note">Anything you want to note? (optional)</label>
+        <textarea id="note" maxlength="200" rows="3"
+          placeholder="e.g. Finished the assignment, then had hotpot with friends."></textarea>
+
+        <div class="composer-foot">
+          <span class="counter" id="counter">0 / 200</span>
+          <button type="submit" class="submit" id="submitBtn">Log today</button>
+        </div>
+      </form>
+      <p class="hint" id="formHint" role="status"></p>
+    </section>
+
+    <!-- Stats -->
+    <section class="stats" id="stats" hidden>
+      <div class="stat">
+        <span class="num" id="statWeek">0</span>
+        <span class="label">Days this week</span>
+      </div>
+      <div class="stat">
+        <span class="num" id="statTotal">0</span>
+        <span class="label">Total entries</span>
+      </div>
+      <div class="stat">
+        <span class="num" id="statAvg">–</span>
+        <span class="label">Avg. mood</span>
+      </div>
+    </section>
+
+    <!-- Entry list -->
+    <section class="timeline">
+      <h2>Recent entries</h2>
+      <ul class="entries" id="entryList"></ul>
+      <p class="empty" id="emptyState">No entries yet — pick a face above to start ✨</p>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
