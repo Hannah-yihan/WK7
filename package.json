@@ -1,0 +1,17 @@
+{
+  "name": "wk7",
+  "version": "1.0.0",
+  "description": "WK7 homework: an interactive mood journal built with Node, Express and lowdb",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "lowdb": "^7.0.1"
+  }
+}
