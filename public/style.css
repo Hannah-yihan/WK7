@@ -27,7 +27,7 @@ body {
 
 .wrap { max-width: 680px; margin: 0 auto; }
 
-/* ---------- 头部 ---------- */
+/* ---------- Header ---------- */
 .hero { margin-bottom: 28px; }
 
 .today {
@@ -47,7 +47,7 @@ body {
 
 .sub { margin: 0; color: var(--muted); font-size: 15px; }
 
-/* ---------- 卡片 ---------- */
+/* ---------- Card ---------- */
 .card {
   background: var(--card);
   border: 1px solid var(--line);
@@ -56,7 +56,7 @@ body {
   padding: 22px;
 }
 
-/* ---------- 心情选择 ---------- */
+/* ---------- Mood picker ---------- */
 .mood-grid {
   display: grid;
   grid-template-columns: repeat(5, 1fr);
@@ -90,7 +90,7 @@ body {
 
 .mood.selected .name { color: var(--accent); font-weight: 600; }
 
-/* ---------- 输入区 ---------- */
+/* ---------- Composer ---------- */
 .field-label {
   display: block;
   margin: 20px 0 8px;
@@ -154,7 +154,7 @@ textarea:focus {
 .hint.ok { color: #4a8f6a; }
 .hint.err { color: #cf5240; }
 
-/* ---------- 统计 ---------- */
+/* ---------- Stats ---------- */
 .stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -179,7 +179,7 @@ textarea:focus {
 
 .stat .label { font-size: 12px; color: var(--muted); }
 
-/* ---------- 时间线 ---------- */
+/* ---------- Timeline ---------- */
 .timeline { margin-top: 36px; }
 
 .timeline h2 {
@@ -248,7 +248,7 @@ textarea:focus {
   border-radius: 15px;
 }
 
-/* ---------- 小屏 ---------- */
+/* ---------- Small screens ---------- */
 @media (max-width: 520px) {
   body { padding: 32px 14px 60px; }
   .hero h1 { font-size: 27px; }
